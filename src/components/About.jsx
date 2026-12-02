@@ -25,7 +25,7 @@ export default function About() {
             </p>
           )}
           <p className="about-bio">
-            I am a PhD candidate in the {affiliation.faculty} at the Technion, advised
+            I completed my PhD in the {affiliation.faculty} at the Technion, advised
             by <a href={affiliation.supervisor.url}>{affiliation.supervisor.name}</a>. {bio}
           </p>
           <nav className="about-links" aria-label="Contact and profiles">

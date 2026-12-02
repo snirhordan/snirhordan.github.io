@@ -1,6 +1,6 @@
 export const siteData = {
   name: 'Snir Hordan',
-  title: 'PhD Candidate, Applied Mathematics',
+  title: 'PhD, Applied Mathematics (2026)',
   bio: 'I develop deep learning methods for data with geometric structure, such as graphs and point clouds. My work identifies fundamental limitations of geometric models and designs provably complete architectures with moderate computational cost. At Oxford, I will extend this work to generative modeling on structured data and to geometric deep learning for biological applications, such as molecular and protein design.',
   affiliation: {
     university: { name: 'Technion, Israel Institute of Technology', url: 'https://www.technion.ac.il/' },
@@ -8,7 +8,7 @@ export const siteData = {
     supervisor: { name: 'Asst. Prof. Nadav Dym', url: 'https://nadavdym.github.io/' },
   },
   nextPosition: {
-    role: 'Incoming Postdoctoral Researcher',
+    role: 'Incoming Postdoctoral Researcher (from Jan 2027)',
     institution: { name: 'University of Oxford', url: 'https://www.ox.ac.uk/' },
     department: { name: 'Department of Computer Science', url: 'https://www.cs.ox.ac.uk/' },
     host: { name: 'Prof. Michael Bronstein', url: 'https://www.cs.ox.ac.uk/people/michael.bronstein/' },
@@ -31,6 +31,10 @@ export const navLinks = [
 ];
 
 export const newsItems = [
+  {
+    date: 'Dec 2026',
+    content: 'Completed my <strong>PhD in Applied Mathematics at the Technion</strong>, passed with no corrections.',
+  },
   {
     date: 'Sep 2026',
     content: 'Will join the <strong><a href="https://www.cs.ox.ac.uk/">Department of Computer Science, University of Oxford</a></strong> as a postdoctoral researcher with <a href="https://www.cs.ox.ac.uk/people/michael.bronstein/">Prof. Michael Bronstein</a>.',
